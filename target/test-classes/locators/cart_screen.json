@@ -1,0 +1,53 @@
+{
+  "total_amount": {
+    "accessibilityId": "total_amount",
+    "id": "com.application.zomato:id/tv_total_amount"
+  },
+  "subtotal": {
+    "id": "com.application.zomato:id/tv_subtotal"
+  },
+  "delivery_fee": {
+    "id": "com.application.zomato:id/tv_delivery_fee"
+  },
+  "discount_amount": {
+    "id": "com.application.zomato:id/tv_discount"
+  },
+  "taxes_charges": {
+    "id": "com.application.zomato:id/tv_taxes"
+  },
+  "apply_coupon_button": {
+    "accessibilityId": "apply_coupon",
+    "id": "com.application.zomato:id/tv_apply_coupon"
+  },
+  "coupon_input": {
+    "id": "com.application.zomato:id/et_coupon_code"
+  },
+  "apply_button": {
+    "id": "com.application.zomato:id/btn_apply"
+  },
+  "coupon_applied_label": {
+    "id": "com.application.zomato:id/tv_coupon_applied"
+  },
+  "coupon_discount_value": {
+    "id": "com.application.zomato:id/tv_coupon_discount"
+  },
+  "remove_coupon_button": {
+    "id": "com.application.zomato:id/iv_remove_coupon"
+  },
+  "cart_item_rows": {
+    "id": "com.application.zomato:id/cl_cart_item"
+  },
+  "delivery_instructions_input": {
+    "id": "com.application.zomato:id/et_instructions"
+  },
+  "place_order_button": {
+    "accessibilityId": "place_order",
+    "id": "com.application.zomato:id/btn_place_order"
+  },
+  "change_address_button": {
+    "id": "com.application.zomato:id/tv_change_address"
+  },
+  "delivery_address_text": {
+    "id": "com.application.zomato:id/tv_delivery_address"
+  }
+}

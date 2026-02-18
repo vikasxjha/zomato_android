@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Environment",
+    "value": "qa"
+  },
+  {
+    "name": "Platform",
+    "value": "Android"
+  },
+  {
+    "name": "App Version",
+    "value": "17.x"
+  },
+  {
+    "name": "Framework",
+    "value": "Appium 2.x + TestNG"
+  },
+  {
+    "name": "Java",
+    "value": "17"
+  }
+]

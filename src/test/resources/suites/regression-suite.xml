@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Zomato Regression Suite" verbose="2">
+    <listeners>
+        <listener class-name="com.zomato.automation.listeners.TestListener"/>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+    </listeners>
+
+    <test name="Smoke Tests">
+        <groups>
+            <run>
+                <include name="smoke"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.zomato.automation.tests.smoke.SmokeTests"/>
+        </classes>
+    </test>
+
+    <test name="Core Business Flow">
+        <groups>
+            <run>
+                <include name="regression"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.zomato.automation.tests.regression.CoreBusinessFlowTests"/>
+        </classes>
+    </test>
+
+    <test name="Payment Tests">
+        <groups>
+            <run>
+                <include name="payments"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.zomato.automation.tests.payments.PaymentTests"/>
+        </classes>
+    </test>
+
+    <test name="Tracking Tests">
+        <groups>
+            <run>
+                <include name="tracking"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.zomato.automation.tests.tracking.TrackingTests"/>
+        </classes>
+    </test>
+
+    <test name="Resilience Tests">
+        <groups>
+            <run>
+                <include name="resilience"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.zomato.automation.tests.regression.ResilienceTests"/>
+        </classes>
+    </test>
+</suite>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Zomato Payments Suite" verbose="2">
+    <listeners>
+        <listener class-name="com.zomato.automation.listeners.TestListener"/>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+    </listeners>
+
+    <test name="Payment Flow Tests">
+        <groups>
+            <run>
+                <include name="payments"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.zomato.automation.tests.payments.PaymentTests"/>
+        </classes>
+    </test>
+</suite>

@@ -1,0 +1,28 @@
+{
+  "restaurant_card_container": {
+    "id": "com.application.zomato:id/cv_restaurant_card"
+  },
+  "restaurant_name": {
+    "accessibilityId": "restaurant_name",
+    "id": "com.application.zomato:id/tv_restaurant_name"
+  },
+  "rating_text": {
+    "id": "com.application.zomato:id/tv_rating"
+  },
+  "delivery_time": {
+    "id": "com.application.zomato:id/tv_delivery_time"
+  },
+  "cost_for_two": {
+    "id": "com.application.zomato:id/tv_cost_for_two"
+  },
+  "cuisine_text": {
+    "id": "com.application.zomato:id/tv_cuisine"
+  },
+  "promoted_label": {
+    "id": "com.application.zomato:id/tv_promoted"
+  },
+  "free_delivery_badge": {
+    "accessibilityId": "free_delivery",
+    "id": "com.application.zomato:id/tv_free_delivery"
+  }
+}

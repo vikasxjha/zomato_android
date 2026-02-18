@@ -1,0 +1,34 @@
+{
+  "upi_option": {
+    "accessibilityId": "upi_payment",
+    "id": "com.application.zomato:id/tv_upi"
+  },
+  "cod_option": {
+    "accessibilityId": "cod_payment",
+    "id": "com.application.zomato:id/tv_cod"
+  },
+  "card_option": {
+    "accessibilityId": "card_payment",
+    "id": "com.application.zomato:id/tv_card"
+  },
+  "upi_id_input": {
+    "id": "com.application.zomato:id/et_upi_id"
+  },
+  "pay_now_button": {
+    "accessibilityId": "pay_now",
+    "id": "com.application.zomato:id/btn_pay"
+  },
+  "payment_amount": {
+    "id": "com.application.zomato:id/tv_payment_amount"
+  },
+  "payment_success_icon": {
+    "id": "com.application.zomato:id/iv_payment_success"
+  },
+  "payment_failure_icon": {
+    "id": "com.application.zomato:id/iv_payment_failure"
+  },
+  "retry_payment_button": {
+    "accessibilityId": "retry_payment",
+    "id": "com.application.zomato:id/btn_retry"
+  }
+}

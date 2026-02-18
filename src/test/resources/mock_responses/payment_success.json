@@ -1,0 +1,10 @@
+{
+  "status": "SUCCESS",
+  "transactionId": "TXN-20260217-MOCK001",
+  "paymentMethod": "UPI",
+  "amount": 450.0,
+  "currency": "INR",
+  "gateway": "razorpay",
+  "message": "Payment processed successfully",
+  "timestamp": "2026-02-17T10:30:00Z"
+}

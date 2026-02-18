@@ -1,0 +1,14 @@
+{
+  "search_bar": {
+    "accessibilityId": "search_bar",
+    "id": "com.application.zomato:id/search_bar"
+  },
+  "location_label": {
+    "accessibilityId": "location_label",
+    "id": "com.application.zomato:id/tv_current_location"
+  },
+  "first_restaurant_card": {
+    "id": "com.application.zomato:id/cv_restaurant",
+    "uiAutomator": "new UiSelector().resourceId(\"com.application.zomato:id/rv_restaurants\").childSelector(new UiSelector().index(0))"
+  }
+}

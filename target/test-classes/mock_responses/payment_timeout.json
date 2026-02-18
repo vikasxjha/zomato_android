@@ -1,0 +1,10 @@
+{
+  "status": "TIMEOUT",
+  "transactionId": null,
+  "paymentMethod": "UPI",
+  "amount": 450.0,
+  "currency": "INR",
+  "errorCode": "GATEWAY_TIMEOUT",
+  "message": "Payment gateway did not respond within the allowed time",
+  "timestamp": "2026-02-17T10:30:00Z"
+}

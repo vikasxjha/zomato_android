@@ -1,0 +1,37 @@
+{
+  "order_status_text": {
+    "accessibilityId": "order_status",
+    "id": "com.application.zomato:id/tv_order_status"
+  },
+  "eta_text": {
+    "accessibilityId": "eta",
+    "id": "com.application.zomato:id/tv_eta"
+  },
+  "rider_name": {
+    "id": "com.application.zomato:id/tv_rider_name"
+  },
+  "cancel_order_button": {
+    "accessibilityId": "cancel_order",
+    "id": "com.application.zomato:id/tv_cancel_order"
+  },
+  "confirm_cancel_button": {
+    "id": "com.application.zomato:id/btn_confirm_cancel"
+  },
+  "support_button": {
+    "accessibilityId": "contact_support",
+    "id": "com.application.zomato:id/btn_support"
+  },
+  "order_id_text": {
+    "id": "com.application.zomato:id/tv_order_id"
+  },
+  "tracking_map": {
+    "id": "com.application.zomato:id/map_view"
+  },
+  "rider_marker": {
+    "id": "com.application.zomato:id/iv_rider_marker"
+  },
+  "delivered_success": {
+    "accessibilityId": "delivered",
+    "id": "com.application.zomato:id/ll_delivered_success"
+  }
+}

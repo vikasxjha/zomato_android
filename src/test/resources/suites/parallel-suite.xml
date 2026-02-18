@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Zomato Parallel Suite" parallel="methods" thread-count="5" verbose="2">
+    <listeners>
+        <listener class-name="com.zomato.automation.listeners.TestListener"/>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+    </listeners>
+
+    <test name="Parallel - Smoke">
+        <classes>
+            <class name="com.zomato.automation.tests.smoke.SmokeTests"/>
+        </classes>
+    </test>
+
+    <test name="Parallel - Core Business Flow">
+        <classes>
+            <class name="com.zomato.automation.tests.regression.CoreBusinessFlowTests"/>
+        </classes>
+    </test>
+
+    <test name="Parallel - Payments">
+        <classes>
+            <class name="com.zomato.automation.tests.payments.PaymentTests"/>
+        </classes>
+    </test>
+
+    <test name="Parallel - Tracking">
+        <classes>
+            <class name="com.zomato.automation.tests.tracking.TrackingTests"/>
+        </classes>
+    </test>
+
+    <test name="Parallel - Resilience">
+        <classes>
+            <class name="com.zomato.automation.tests.regression.ResilienceTests"/>
+        </classes>
+    </test>
+</suite>

@@ -1,0 +1,7 @@
+{
+  "orderId": "ORD-MOCK-001",
+  "riderStatus": "UNAVAILABLE",
+  "message": "We're finding a delivery partner for your order. This may take a few minutes.",
+  "estimatedWaitTime": "10-15 mins",
+  "retryAfterSeconds": 30
+}

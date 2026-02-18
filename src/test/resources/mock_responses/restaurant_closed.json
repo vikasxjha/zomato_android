@@ -1,0 +1,11 @@
+{
+  "restaurantId": "REST-MOCK-001",
+  "name": "Test Restaurant",
+  "isOpen": false,
+  "closedReason": "OUTSIDE_OPERATING_HOURS",
+  "message": "Sorry, this restaurant is currently closed. It opens at 11:00 AM",
+  "operatingHours": {
+    "open": "11:00",
+    "close": "23:00"
+  }
+}

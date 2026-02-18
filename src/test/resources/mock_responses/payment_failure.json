@@ -1,0 +1,10 @@
+{
+  "status": "FAILED",
+  "transactionId": "TXN-20260217-MOCK002",
+  "paymentMethod": "UPI",
+  "amount": 450.0,
+  "currency": "INR",
+  "errorCode": "PAYMENT_DECLINED",
+  "message": "Payment was declined by the bank",
+  "timestamp": "2026-02-17T10:30:00Z"
+}

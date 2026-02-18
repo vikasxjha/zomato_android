@@ -1,0 +1,22 @@
+{
+  "item_name": {
+    "id": "com.application.zomato:id/tv_item_name"
+  },
+  "item_quantity": {
+    "id": "com.application.zomato:id/tv_quantity"
+  },
+  "increment_button": {
+    "accessibilityId": "increment",
+    "id": "com.application.zomato:id/btn_increment"
+  },
+  "decrement_button": {
+    "accessibilityId": "decrement",
+    "id": "com.application.zomato:id/btn_decrement"
+  },
+  "item_price": {
+    "id": "com.application.zomato:id/tv_item_price"
+  },
+  "customization_label": {
+    "id": "com.application.zomato:id/tv_customization"
+  }
+}

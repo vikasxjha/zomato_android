@@ -1,0 +1,21 @@
+{
+  "search_input": {
+    "accessibilityId": "search_input",
+    "id": "com.application.zomato:id/et_search"
+  },
+  "clear_search_button": {
+    "accessibilityId": "clear_search",
+    "id": "com.application.zomato:id/iv_clear_search"
+  },
+  "first_search_result": {
+    "id": "com.application.zomato:id/tv_restaurant_name",
+    "uiAutomator": "new UiSelector().resourceId(\"com.application.zomato:id/rv_search_results\").childSelector(new UiSelector().index(0))"
+  },
+  "search_result_items": {
+    "id": "com.application.zomato:id/cv_search_result"
+  },
+  "no_results_message": {
+    "accessibilityId": "no_results",
+    "id": "com.application.zomato:id/tv_no_results"
+  }
+}

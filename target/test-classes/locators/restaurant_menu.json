@@ -1,0 +1,53 @@
+{
+  "restaurant_name": {
+    "accessibilityId": "restaurant_name",
+    "id": "com.application.zomato:id/tv_restaurant_name"
+  },
+  "restaurant_rating": {
+    "accessibilityId": "restaurant_rating",
+    "id": "com.application.zomato:id/tv_rating"
+  },
+  "delivery_time": {
+    "accessibilityId": "delivery_time",
+    "id": "com.application.zomato:id/tv_delivery_time"
+  },
+  "first_add_button": {
+    "id": "com.application.zomato:id/btn_add",
+    "uiAutomator": "new UiSelector().resourceId(\"com.application.zomato:id/btn_add\").instance(0)"
+  },
+  "add_button": {
+    "id": "com.application.zomato:id/btn_add"
+  },
+  "customization_popup": {
+    "id": "com.application.zomato:id/cl_customization_popup"
+  },
+  "first_customization_option": {
+    "id": "com.application.zomato:id/rb_customization",
+    "uiAutomator": "new UiSelector().resourceId(\"com.application.zomato:id/rb_customization\").instance(0)"
+  },
+  "add_item_confirm_button": {
+    "accessibilityId": "add_item",
+    "id": "com.application.zomato:id/btn_add_item"
+  },
+  "view_cart_button": {
+    "accessibilityId": "view_cart",
+    "id": "com.application.zomato:id/btn_view_cart"
+  },
+  "cart_count_badge": {
+    "id": "com.application.zomato:id/tv_cart_count"
+  },
+  "veg_toggle": {
+    "accessibilityId": "veg_toggle",
+    "id": "com.application.zomato:id/switch_veg"
+  },
+  "veg_toggle_active": {
+    "id": "com.application.zomato:id/switch_veg_active"
+  },
+  "menu_search_button": {
+    "accessibilityId": "menu_search",
+    "id": "com.application.zomato:id/iv_menu_search"
+  },
+  "menu_search_input": {
+    "id": "com.application.zomato:id/et_menu_search"
+  }
+}

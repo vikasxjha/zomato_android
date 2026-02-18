@@ -1,0 +1,18 @@
+{
+  "phone_input": {
+    "accessibilityId": "phone_number_input",
+    "id": "com.application.zomato:id/et_phone_number"
+  },
+  "continue_button": {
+    "accessibilityId": "continue_button",
+    "id": "com.application.zomato:id/btn_continue"
+  },
+  "otp_input": {
+    "accessibilityId": "otp_input",
+    "id": "com.application.zomato:id/et_otp"
+  },
+  "skip_button": {
+    "accessibilityId": "skip_login",
+    "id": "com.application.zomato:id/tv_skip"
+  }
+}
